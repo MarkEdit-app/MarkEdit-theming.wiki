@@ -1,4 +1,4 @@
-## Color Customization
+## Customization
 
 In [settings.json](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#advanced-settings), you can define a settings node named `extension.markeditTheming` to override colors, for example:
 
